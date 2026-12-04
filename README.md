@@ -1,0 +1,2 @@
+# Cardio Transformer Lab
+Deploy root to Vercel, Other preset, output public. Frontend and API status endpoint work; inference intentionally unavailable until real dataset and weights are supplied. Original training script in research/original.py requires cardio_train.csv (semicolon separated). It uses a single embedded token, so attention does not operate across individual features. The example input in original code is not reliable; UI uses standard cardio column order, verify against CSV before training. No medical use.
